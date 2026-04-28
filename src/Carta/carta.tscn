@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dg5v1yfuimwu1"]
+
+[ext_resource type="Texture2D" uid="uid://mvklublgddfp" path="res://assets/cartas/messi.webp" id="1_ne1b4"]
+[ext_resource type="Script" uid="uid://c4as88btjx4dl" path="res://src/Carta/carta.gd" id="2_t52cw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t52cw"]
+size = Vector2(707.69183, 984.6147)
+
+[node name="Carta" type="Area2D" unique_id=1502026361]
+script = ExtResource("2_t52cw")
+
+[node name="CartaImagen" type="Sprite2D" parent="." unique_id=1339223202]
+scale = Vector2(0.1300001, 0.1300001)
+texture = ExtResource("1_ne1b4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2145318192]
+scale = Vector2(0.1300001, 0.1300001)
+shape = SubResource("RectangleShape2D_t52cw")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

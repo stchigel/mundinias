@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dcjxaubd7dout"]
+
+[ext_resource type="Script" uid="uid://1x4o6g6uk5an" path="res://src/Game/game.gd" id="1_60cvd"]
+[ext_resource type="Texture2D" uid="uid://datutq25wg30g" path="res://assets/futbol.png" id="2_k6qo2"]
+[ext_resource type="Script" uid="uid://dx3qhqsatmsy1" path="res://src/Game/marker_2d.gd" id="4_bob6j"]
+[ext_resource type="PackedScene" uid="uid://dg5v1yfuimwu1" path="res://src/Carta/carta.tscn" id="5_3s8ir"]
+
+[node name="Game" type="Node2D" unique_id=2080248926]
+script = ExtResource("1_60cvd")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1696104626]
+offset_right = 1152.0
+offset_bottom = 648.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+color = Color(7.821247e-07, 0.34529272, 0.12206482, 1)
+
+[node name="Futbol" type="Sprite2D" parent="ColorRect" unique_id=1639337719]
+modulate = Color(1, 1, 1, 0.39215687)
+position = Vector2(576, 324)
+scale = Vector2(1.5652175, 1.5652174)
+texture = ExtResource("2_k6qo2")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1093202179]
+position = Vector2(576, 608)
+script = ExtResource("4_bob6j")
+card_scene = ExtResource("5_3s8ir")
